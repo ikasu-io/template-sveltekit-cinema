@@ -11,7 +11,7 @@
 
 <section class="section container">
 	<p class="eyebrow">About</p>
-	<h1 class="title">A cinema under a painted sky</h1>
+	<h1 class="title">A cinema under a <em>painted sky</em></h1>
 </section>
 
 <section class="container story">
@@ -40,7 +40,7 @@
 
 <section class="section container booth">
 	<div>
-		<h2 class="section-title">The booth</h2>
+		<h2 class="section-title">The <em>booth</em></h2>
 		<p class="lead">
 			Screen 1 has a digital projector like every cinema, and a 1958 35mm projector that came from a
 			cinema in Leeds when it closed. Our volunteers keep it running; about one film a week is
@@ -54,8 +54,9 @@
 <style>
 	.title {
 		margin-top: 0.75rem;
-		font-size: clamp(3rem, 9vw, 7.5rem);
-		max-width: 14ch;
+		margin-top: 1.25rem;
+		font-size: clamp(2.4rem, 6vw, 5rem);
+		max-width: 16ch;
 	}
 	.story :global(.wide) {
 		width: 100%;
@@ -69,7 +70,7 @@
 		margin-top: 3rem;
 	}
 	.columns h2 {
-		font-size: 2.25rem;
+		font-size: 1.6rem;
 		margin-bottom: 1rem;
 	}
 	.columns p {

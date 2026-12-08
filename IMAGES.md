@@ -18,8 +18,8 @@ them as AI-generated.
 The film posters are not images: they are drawn in CSS from each film's
 title and colour (`src/lib/components/Poster.svelte`). The logo and
 favicon are SVG drawings made for this site, under the same licence. The
-fonts Big Shoulders Display and Literata are under the SIL Open Font
-License (`static/fonts/OFL-*.txt`).
+fonts Archivo (cut to its expanded width) and Literata are under the SIL
+Open Font License (`static/fonts/OFL-*.txt`).
 
 ## Videos
 

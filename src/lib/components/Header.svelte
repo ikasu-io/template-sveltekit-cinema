@@ -51,55 +51,81 @@
 		position: sticky;
 		top: 0;
 		z-index: 20;
-		background: rgb(18 16 20 / 0.92);
-		backdrop-filter: blur(10px);
+		background: rgb(16 14 18 / 0.72);
+		backdrop-filter: blur(14px) saturate(1.2);
 		border-bottom: 1px solid var(--line);
 	}
 	.row {
 		display: flex;
 		align-items: center;
-		gap: 2rem;
+		gap: 2.5rem;
 		min-height: 4.25rem;
 	}
 	.brand {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.6rem;
+		gap: 0.7rem;
 		color: var(--screen);
 		text-decoration: none;
-		font: 800 1.6rem/1 var(--display);
-		letter-spacing: 0.06em;
+		font: 700 0.9375rem/1 var(--display);
+		letter-spacing: 0.1em;
 		text-transform: uppercase;
+	}
+	.brand :global(.logo) {
+		transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+	}
+	.brand:hover :global(.logo) {
+		transform: rotate(-35deg);
 	}
 	nav {
 		margin-left: auto;
 	}
 	.links {
 		display: flex;
-		gap: 1.75rem;
+		gap: 2rem;
 	}
 	.links a {
+		position: relative;
 		color: var(--screen);
 		text-decoration: none;
-		font: 700 1.0625rem/1 var(--display);
-		letter-spacing: 0.12em;
+		font: 500 0.6875rem/1 var(--display);
+		letter-spacing: 0.16em;
 		text-transform: uppercase;
 	}
-	.links a:hover,
-	.links a[aria-current='page'] {
-		color: var(--brass);
+	.links a::after {
+		content: '';
+		position: absolute;
+		left: 50%;
+		bottom: -0.7rem;
+		width: 5px;
+		height: 5px;
+		border-radius: 50%;
+		background: var(--brass);
+		transform: translateX(-50%) scale(0);
+		transition: transform 0.25s;
+	}
+	.links a:hover::after,
+	.links a[aria-current='page']::after {
+		transform: translateX(-50%) scale(1);
 	}
 	.phone {
 		display: grid;
-		text-align: right;
+		gap: 0.3rem;
+		padding-left: 2rem;
+		border-left: 1px solid var(--line);
+		text-align: left;
 		color: var(--screen);
 		text-decoration: none;
-		font: 600 0.9375rem/1.2 var(--mono);
+		font: 500 0.8125rem/1 var(--display);
+		font-variant-numeric: tabular-nums;
 	}
 	.phone span {
-		font: 700 0.6875rem/1.2 var(--display);
+		font: 600 0.5625rem/1 var(--display);
 		letter-spacing: 0.18em;
 		text-transform: uppercase;
+		color: var(--brass);
+	}
+	.phone:hover {
 		color: var(--brass);
 	}
 	.menu {
@@ -110,10 +136,11 @@
 	.menu summary {
 		cursor: pointer;
 		list-style: none;
-		padding: 0.45rem 0.9rem;
-		border: 1px solid var(--line);
-		font: 700 1rem/1 var(--display);
-		letter-spacing: 0.12em;
+		padding: 0.6rem 1rem;
+		border: 1px solid rgb(243 238 228 / 0.4);
+		border-radius: 999px;
+		font: 600 0.6875rem/1 var(--display);
+		letter-spacing: 0.14em;
 		text-transform: uppercase;
 	}
 	.menu summary::-webkit-details-marker {
@@ -122,20 +149,21 @@
 	.menu ul {
 		position: absolute;
 		right: 0;
-		top: calc(100% + 0.5rem);
-		min-width: 14rem;
-		padding: 0.75rem;
+		top: calc(100% + 0.75rem);
+		min-width: 16rem;
+		padding: 0.5rem 1.25rem;
 		background: var(--smoke);
 		border: 1px solid var(--line);
 	}
+	.menu li + li {
+		border-top: 1px solid var(--line);
+	}
 	.menu a {
 		display: block;
-		padding: 0.55rem 0.5rem;
+		padding: 0.9rem 0;
 		color: var(--screen);
 		text-decoration: none;
-		font: 700 1.125rem/1.2 var(--display);
-		letter-spacing: 0.08em;
-		text-transform: uppercase;
+		font: 600 0.9375rem/1.2 var(--display);
 	}
 	@media (max-width: 52rem) {
 		nav,

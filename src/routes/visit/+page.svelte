@@ -12,7 +12,7 @@
 
 <section class="section container">
 	<p class="eyebrow">Visit</p>
-	<h1 class="section-title">Prices, access, the bar</h1>
+	<h1 class="section-title">Prices, access, <em>the bar</em></h1>
 
 	<div class="grid">
 		<div class="block">
@@ -55,7 +55,7 @@
 	<Photo name="foyer-bar" sizes="(min-width: 60rem) 50vw, 100vw" class="bar-photo" />
 	<div class="bar-text">
 		<p class="eyebrow">The café-bar</p>
-		<h2 class="section-title">An hour before the first film</h2>
+		<h2 class="section-title">An hour before the <em>first film</em></h2>
 		<p class="lead">
 			Local beer from Halwick Brewery on tap, wine by the glass, good coffee and cake from the
 			market. Take your drink into the screen — we ask only that it’s not crisps during the silent
@@ -67,7 +67,7 @@
 <section class="section container getting">
 	<div>
 		<p class="eyebrow">Getting here</p>
-		<h2 class="section-title">Market Hill</h2>
+		<h2 class="section-title">Market <em>Hill</em></h2>
 		<p class="lead">
 			{site.address.building}, {site.address.street}, {site.address.town}. Two minutes from the bus
 			station; the 14 and the 22 stop outside until 23:30. Short-stay car park on Wool Lane, free
@@ -88,8 +88,11 @@
 		padding: clamp(1.25rem, 3vw, 2rem);
 		background: var(--smoke);
 	}
-	h2 {
-		font-size: 1.875rem;
+	.block h2 {
+		font-size: 1.5rem;
+	}
+	.block {
+		border-top: 1px solid var(--brass);
 	}
 	.second {
 		margin-top: 2rem;
@@ -108,7 +111,8 @@
 	}
 	td {
 		text-align: right;
-		font: 600 1.125rem/1 var(--mono);
+		font: 600 1.125rem/1 var(--display);
+		font-variant-numeric: tabular-nums;
 		color: var(--brass);
 	}
 	.small {
@@ -166,7 +170,8 @@
 		align-self: center;
 	}
 	.bar .eyebrow,
-	.bar .lead {
+	.bar .lead,
+	.bar h2 em {
 		color: var(--screen);
 	}
 	.bar .lead {

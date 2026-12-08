@@ -13,7 +13,7 @@
 <section class="section container intro">
 	<div>
 		<p class="eyebrow">Membership</p>
-		<h1 class="section-title">Keep the projector running</h1>
+		<h1 class="section-title">Keep the projector <em>running</em></h1>
 		<p class="lead">
 			The Orrery is run by a charitable trust. Members pay for the things a cinema this size couldn’t
 			otherwise do: films on 35mm, relaxed screenings, the schools programme. In return: cheaper
@@ -42,7 +42,7 @@
 </section>
 
 <section class="section container faq">
-	<h2 class="section-title">Questions</h2>
+	<h2 class="section-title">Your <em>questions</em></h2>
 	{#each membershipFaq as item (item.q)}
 		<details>
 			<summary>{item.q}</summary>
@@ -84,16 +84,17 @@
 		border-color: var(--velvet);
 	}
 	.badge {
-		font: 700 0.75rem/1 var(--display);
-		letter-spacing: 0.2em;
+		font: 600 0.625rem/1 var(--display);
+		letter-spacing: 0.16em;
 		text-transform: uppercase;
 		color: var(--brass);
 	}
 	.level h2 {
-		font-size: 2.5rem;
+		font-size: 1.75rem;
 	}
 	.price {
-		font: 600 2rem/1 var(--mono);
+		font: 600 2rem/1 var(--display);
+		font-variant-numeric: tabular-nums;
 		color: var(--brass);
 	}
 	.level.highlight .price,
@@ -101,6 +102,7 @@
 		color: var(--screen);
 	}
 	.price span {
+		margin-left: 0.35rem;
 		font: 400 0.9375rem/1 var(--body);
 		color: var(--muted);
 	}
@@ -110,6 +112,7 @@
 	.level ul {
 		display: grid;
 		gap: 0.5rem;
+		align-content: start;
 		flex: 1;
 	}
 	.level li {
@@ -131,8 +134,8 @@
 	}
 	.faq summary {
 		cursor: pointer;
-		font: 800 1.5rem/1.1 var(--display);
-		text-transform: uppercase;
+		padding-block: 0.5rem;
+		font: 600 1.125rem/1.3 var(--display);
 	}
 	.faq summary:first-of-type {
 		margin-top: 0;

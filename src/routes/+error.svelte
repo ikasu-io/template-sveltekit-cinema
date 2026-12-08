@@ -9,7 +9,9 @@
 
 <section class="section container">
 	<p class="eyebrow">{page.status}</p>
-	<h1 class="title">{page.status === 404 ? 'This reel is missing' : 'Something went wrong'}</h1>
+	<h1 class="title">
+		{#if page.status === 404}This reel is <em>missing</em>{:else}Something went wrong{/if}
+	</h1>
 	<p class="lead">
 		{page.status === 404
 			? 'The page you were looking for isn’t on our programme.'
@@ -20,8 +22,8 @@
 
 <style>
 	.title {
-		margin-top: 0.75rem;
-		font-size: clamp(3rem, 9vw, 7rem);
+		margin-top: 1.25rem;
+		font-size: clamp(2.4rem, 6vw, 5rem);
 	}
 	.lead {
 		margin: 1rem 0 2rem;

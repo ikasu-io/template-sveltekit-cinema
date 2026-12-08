@@ -115,7 +115,7 @@
 
 {#if others.length}
 	<section class="section container more">
-		<h2 class="section-title">Also at The Orrery</h2>
+		<h2 class="section-title">Also at <em>The Orrery</em></h2>
 		<ul class="films">
 			{#each others as other (other.slug)}
 				<li><FilmCard film={other} /></li>
@@ -139,8 +139,8 @@
 		color: inherit;
 	}
 	h1 {
-		margin-top: 0.75rem;
-		font-size: clamp(3rem, 8vw, 6.5rem);
+		margin-top: 1.25rem;
+		font-size: clamp(2.4rem, 5.6vw, 4.6rem);
 	}
 	.facts {
 		display: grid;
@@ -149,8 +149,8 @@
 		margin: 2rem 0 0;
 	}
 	.facts dt {
-		font: 700 0.75rem/1 var(--display);
-		letter-spacing: 0.2em;
+		font: 600 0.625rem/1 var(--display);
+		letter-spacing: 0.16em;
 		text-transform: uppercase;
 		color: var(--brass);
 	}
@@ -163,10 +163,12 @@
 		margin-top: 1.5rem;
 	}
 	.tags span {
-		padding: 0.2rem 0.6rem;
-		background: var(--velvet);
-		font: 700 0.8125rem/1.3 var(--display);
-		letter-spacing: 0.1em;
+		padding: 0.4rem 0.7rem;
+		border: 1px solid rgb(201 164 92 / 0.5);
+		border-radius: 999px;
+		color: var(--brass);
+		font: 600 0.625rem/1 var(--display);
+		letter-spacing: 0.12em;
 		text-transform: uppercase;
 	}
 	.synopsis {
@@ -176,8 +178,8 @@
 		max-width: 38rem;
 	}
 	.when-title {
-		margin-top: 3rem;
-		font-size: 2rem;
+		margin-top: 3.5rem;
+		font-size: 1.5rem;
 	}
 	.when {
 		margin-top: 1rem;
@@ -191,7 +193,8 @@
 		border-bottom: 1px solid var(--line);
 	}
 	.times {
-		font: 600 1.125rem/1.3 var(--mono);
+		font: 600 1.0625rem/1.3 var(--display);
+		font-variant-numeric: tabular-nums;
 		color: var(--brass);
 		white-space: pre;
 	}
@@ -204,8 +207,8 @@
 		color: var(--muted);
 	}
 	.media-title {
-		margin-top: 3rem;
-		font-size: 2rem;
+		margin-top: 3.5rem;
+		font-size: 1.5rem;
 	}
 	.media {
 		display: block;
